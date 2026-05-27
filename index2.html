@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de empleo</title>
+</head>
+<body>
+    <h1>Formulario de empleo</h1>
+    <form>
+         <!-- Nombre -->
+          <label for="Nombre">Nombre:</label>
+          <input type="text" id="Nombre required">
+          <br><br>
+          <!-- Apellidos -->
+           <label for="apellidos">Apellidos</label>
+           <input type="text" id="apellidos" required>
+           <br><br>
+            <!-- Correo -->
+             <label for="correo">Correo electronico</label>
+             <input type="email" id="correo" required>
+             <br><br>
+
+             <!-- Fecha disponibilidad -->
+             <label for="fecha">Fecha de disponibilidad:</label>
+             <input type="date" id="fecha">
+             <br><br>
+              <!-- Nivel de estudio -->
+        <label for="nivel">Nivel de estudio:</label>
+        <select id="nivel">
+            <option>Secundaria</option>
+            <option>Técnico</option>
+            <option>Tecnólogo</option>
+            <option>Universitario</option>
+            <option>Posgrado</option>
+        </select>
+        <br><br>
+        <!-- Años de experiencia -->
+        <label for="experiencia">Años de experiencia:</label>
+        <input type="number" id="experiencia" min="0" max="50">
+        <br><br>
+        <!-- Lenguajes de programación -->
+        <p>Lenguajes de programación (mínimo 3):</p>
+        <input type="checkbox" name="lenguaje"> Java
+        <br>
+         <input type="checkbox" name="lenguaje"> Python
+        <br>
+         <input type="checkbox" name="lenguaje"> JavaScript
+        <br>
+        <input type="checkbox" name="lenguaje"> C++
+        <br>
+        <input type="checkbox" name="lenguaje"> PHP
+        <br><br>
+        <!-- Carta de presentación -->
+        <label for="carta">Carta de presentación:</label>
+        <br>
+        <textarea id="carta" rows="6" cols="40"></textarea>
+        <br><br>
+
+</body>
+</html>

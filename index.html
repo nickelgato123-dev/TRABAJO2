@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <h2>Datos Peronales</h2>
+        <label for="nombreUsuario">Nombre Usuario</label>
+        <input type="text" id="nombreUsuario" name="Nombre" placeholder="ej: Juan perez">
+        <br><br>
+        <label for="CorreoUsuario">correo electronico:</label>
+        <input type="email" id="CorreoUsuario" name="email" placeholder="correo@ejemplo.com" required>
+    </form>
+    <form action="">
+        <h2>Diferentes tipos de inputs</h2>
+        <label for="contraseña">contraseña:</label>
+        <input type="password" name="clave" id="pass">
+        <br><br>
+        <label for="edad">edad:</label>
+        <input type="number" name="edad" id="edad" min="18" max="99">
+        <br><br>
+        <label for="nacimiento">fecha de nacimiento</label>
+        <input type="date" name="fecha_nac" id="nacimiento">
+        <br><br>
+        <p>selecciona tu plan</p>
+        <input type="radio" name="plan" id="planGratis"
+        value="Gratis">
+        <label for="planGratis">Plan Gratis</label>
+        <input type="radio" name="Plan" id="PlanPremium"
+        value="Pro">
+        <label for="PlanPremium">Plan Premium</label>
+        <br><br>
+        <input type="checkbox" id="terminos" name="terminos" required>
+        <label for="terminos">acepto terminos y condiciones</label>
+
+        <button type="submit">Enviar Formulario</button>
+        <button type="reset">Limpiar Formulario</button>
+
+    </form>
+    <form action="">
+        <h2>Textarea y Selects</h2>
+        <label for="Pais">¿De que pais nos visitas?</label>
+        <select name="pais" id="pais">
+            <option value="">--SELECCIONE UNA OPCION--</option>
+            <option value="CO">Colombia</option>
+            <option value="AR">Argentina</option>
+            <option value="ES">España</option>
+            <option value="MX">Mexico</option>
+        </select>
+        <br><br>
+        <label for="Mesnaje">Dejanos tu opinion:</label>
+        <br>
+        <textarea name="Mesnaje" id="mensaje" rows="4" cols="50" placeholder="Escribe aqui..."></textarea>
+    </form>
+</body>
+</html>
